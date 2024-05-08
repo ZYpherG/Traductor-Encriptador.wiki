@@ -12,7 +12,15 @@ Este proyecto tendra como afinidad aplicar conocimientos adquiridos como:
 
 
 
+
+
+
+# 
+# 
+# 
+
 INTEGRANTES:
-1. Geovany Marcelino Jiménez Miranda    9989-19-13602
+
+1. Geovany Marcelino Jiménez Miranda.
 2.
 3.
