@@ -20,7 +20,9 @@ Este proyecto tendra como afinidad aplicar conocimientos adquiridos como:
 # 
 
 INTEGRANTES:
-
-1. Geovany Marcelino Jiménez Miranda.
-2.
-3.
+Jorge David Gatica Garcia
+9989-22-128
+Giovanni Steve Cifuentes Palencia
+9989-22-1822
+Geovani Marcelino Jimenez Miranda
+9989-19-13602
