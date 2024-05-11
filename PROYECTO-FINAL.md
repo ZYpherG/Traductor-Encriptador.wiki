@@ -1,3 +1,6 @@
+OBJETIVO
+
+
 ******DOCUMENTACION TRADUCTOR ENCRIPTADOR******
 
 proyecto constara de 3 Fases, las cuales permitirán al estudiante ir desempeñando cada una de las habilidades adquiridas.
