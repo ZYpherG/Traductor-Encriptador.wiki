@@ -1,7 +1,7 @@
-Universidad Mariano Gálvez de Guatemala
-Facultad de Ingeniería en sistemas 
-Curso: Programación lll
-Ing. Axel Emmanuel Aguilar Carrillo
+Universidad Mariano Gálvez de Guatemala# 
+Facultad de Ingeniería en sistemas # 
+Curso: Programación lll# 
+Ing. Axel Emmanuel Aguilar Carrillo# 
 
 
 
