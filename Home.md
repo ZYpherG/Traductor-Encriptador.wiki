@@ -11,9 +11,14 @@ Bienvenido a la documentación del Traductor Encriptador en C++, una solución i
 
 Este proyecto final se centra en el desarrollo de un traductor encriptador en C++, abarcando tres fases principales:    
 
-La Fase 1 implica la creación de una aplicación que lea un archivo con registros de palabras en español y sus traducciones a italiano, francés, alemán e inglés. La aplicación debe cargar información desde un archivo, agregar y eliminar nodos en un árbol de palabras, y reproducir el audio de las palabras traducidas.    
+La Fase 1    
+Creación de una aplicación que lea un archivo con registros de palabras en español y sus traducciones a italiano, francés, alemán e inglés.     
+La aplicación debe cargar información desde un archivo, agregar y eliminar nodos en un árbol de palabras, y reproducir el audio de las palabras traducidas.    
 
-En la Fase 2, se implementará un árbol AVL para gestionar la carga y búsqueda de palabras, además de encriptar las palabras buscadas utilizando una palabra clave ("Umg"), generando archivos con la llave, la conversión resultante y la información original.     
+En la Fase 2      
+se implementará un árbol AVL para gestionar la carga y búsqueda de palabras, además de encriptar las palabras buscadas utilizando una palabra clave ("Umg"), generando archivos con la llave, la conversión resultante y la información original.     
 
-La Fase 3 busca mejorar la funcionalidad de la aplicación, garantizando la confidencialidad de los perfiles de usuarios mediante la encriptación de información y creación de llaves para restringir el acceso. También se implementará un sistema de usuarios y métodos para prevenir la modificación externa de archivos, asegurando la integridad de los datos. Cada fase será documentada y diagramada claramente, asegurando un desarrollo ordenado y comprensible del proyecto.
+La Fase 3     
+Garantiza la confidencialidad de los perfiles de usuarios mediante la encriptación de información y creación de llaves para restringir el acceso.     
+También se implementará un sistema de usuarios y métodos para prevenir la modificación externa de archivos, asegurando la integridad de los datos. 
 
