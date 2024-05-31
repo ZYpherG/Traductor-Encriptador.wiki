@@ -1,3 +1,5 @@
+Fase 2: Diseño Lógico
+
 ![image](https://github.com/ZYpherG/Traductor-Encriptador/assets/163704995/9f9dcba3-f22e-469d-916c-a04b1a2ff05a)
 
 ![image](https://github.com/ZYpherG/Traductor-Encriptador/assets/163704995/64033f8f-a0a6-4ccb-9662-1c17859ef977)
