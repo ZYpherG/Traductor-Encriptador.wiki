@@ -3,8 +3,7 @@
 En el siguiente manual de referencia describimos la funcionalidad y las características principales del traductor encriptador desarrollado en C++.    
 Proporcionando una descripción detallada del diseño, implementación y principios de funcionamiento del sistema.     
 Los idiomas soportados son Español a Inglés, Italiano, Francés y Alemán.     
-El objetivo es aplicar conocimientos adquiridos como recursividad, manejo de archivos y uso de árboles.     
-El proyecto se divide en tres fases: captura y definición de datos, diseño lógico, e implementación y pruebas.    
+El objetivo es aplicar conocimientos adquiridos como recursividad, manejo de archivos y uso de árboles.      
 
 ## Introduccion   
 
