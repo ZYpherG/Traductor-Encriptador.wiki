@@ -108,15 +108,9 @@ Encriptar las Palabras: Leer la cadena de texto y reemplazar cada letra con su c
    
    
 
-Vocales:     
+Vocales:      
 
-Letra | Código
--- | --
-a | U1
-e | U2
-i | U3
-o | U4
-u | U5
+![2](https://github.com/ZYpherG/Traductor-Encriptador/assets/163704995/0ac10d4f-00ad-4494-9700-7d11a1b26443)
 
 
 Abecedario:    
