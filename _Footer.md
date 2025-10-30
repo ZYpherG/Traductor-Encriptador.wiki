@@ -1,5 +1,5 @@
 # Integrantes    
 
-Giovanni Steve Cifuentes Palencia     9989-22-1822    
-Jorge David Gatica García             9989-22-128    
-Geovany Marcelino Jimenez Miranda     9989-19-13602    
+José Fernando Sarceño mejicano        0900-18-9669
+Douglas Geovanny Ramirez Rodriguez    0900-17-10590  
+Geovany Marcelino Jimenez Miranda     0900-19-13602   
